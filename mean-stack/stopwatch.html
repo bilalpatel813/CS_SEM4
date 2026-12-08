@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <title>
+        stopwatch
+    </title>
+    <style>
+        body {
+          font-family: system-ui, -apple-system, sans-serif;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          height: 100vh;
+          margin: 0;
+          background-color: #f4f4f9;
+        }
+        .stopwatch {
+          background: #ffffff;
+          padding: 2rem 3rem;
+          border-radius: 12px;
+          box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+          text-align: center;
+        }
+        #display {
+          font-size: 3.5rem;
+          font-weight: bold;
+          font-variant-numeric: tabular-nums;
+          margin-bottom: 1.5rem;
+          color: #222;
+        }
+        .controls button {
+          font-size: 1rem;
+          padding: 0.6rem 1.4rem;
+          margin: 0 0.3rem;
+          border: none;
+          border-radius: 6px;
+          cursor: pointer;
+          color: white;
+          transition: opacity 0.2s;
+        }
+        .controls button:hover {
+          opacity: 0.85;
+        }
+        #start-btn { background-color: #28a745; }
+        #stop-btn  { background-color: #dc3545; }
+        #resetBtn { background-color: #6c757d; }
+      </style>
+    </head>
+    <body>
+    
+      <div class="stopwatch">
+        <div id="time"> 00:00:00 </div>
+        <div class="controls">
+          <button id="start-btn">Start</button>
+          <button id="stop-btn">Stop</button>
+          <button id="resetBtn">Reset</button>
+        </div>
+      </div>
+      <script src="stopwatch.js"></script>
+</html>
